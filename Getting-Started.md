@@ -25,7 +25,7 @@ Download ZIP release and place the files in:
 * **zBassMusic.dll** in `<GOTHIC_DIR>/System/Autorun`
 * **UnionAPI.dll** in `<GOTHIC_DIR>/System/Autorun`
 
-The Autorun method loads the plugin every time when you run the game and doesn't care if it's a mod or not. This method is useful only for development, but you should ship your mod like that, because it may interfere with other mods.
+The Autorun method loads the plugin every time when you run the game and doesn't care if it's a mod or not. This method is useful only for development, but you shouldn't ship your mod like that, because it may interfere with other mods.
 
 #### Option 2: DLL in SystemPack.ini
 Download ZIP release and place all DLL files in `<GOTHIC_DIR>/System`. Then in SystemPack.ini you can specify a list of plugins to load:
