@@ -32,7 +32,7 @@ Download ZIP release and place all DLL files in `<GOTHIC_DIR>/System`. Then in S
 ```
 [PLUGINS]
 UseAdaptiveHooks = false
-PluginList = *UnionAPI, zBassMusic      ; <---- here. UnionAPI has a * symbol to make sure it loads first.
+PluginList = *UnionAPI, zBassMusic   ; <-- here. UnionAPI has a * symbol to make sure it loads first.
 UseVDFS = true
 AutorunFilter = dll, m3d, src, d
 AutorunDependenciesSortion = true
@@ -48,16 +48,19 @@ Download VDF release and place the file in `<GOTHIC_DIR>/Data`. It works similar
 The best way of including zBassMusic is your mod is to actually include it as one of the .mod files. Download VDF release and change the file extension to .mod (.mod files are just .vdf). Place your mod and zBassMusic.mod in `<GOTHIC_DIR>/Data/ModVDF`. Then you can include the plugin in your .ini file:
 ```
 [FILES]
-VDF=MySuperDuperMod_Powrotnik_3_0.mod  zBassMuisc.mod    ; NOTICE DOUBLE SPACE! You have to separate every .mod file with 2 spaces
+VDF=MySuperDuperMod_Powrotnik_3_0.mod  zBassMuisc.mod   
+; NOTICE DOUBLE SPACE! You have to separate every .mod file with 2 spaces.
 ```
 
 zBassMusic will load only when you start the mod using GothicStarter, so it's perfect for distribution.
 
 #### Option 5: Embed DLLs in your MOD
 You can also download ZIP release and insert the files directly to your .mod file. In this case, every file should go to `System/Autorun/` directory inside VDF.
- 
+
 #### DLL couldn't load if using VDF/MOD
+
 zBassMusic uses `bass.dll` library which is not related to Gothic and Union, so sometimes it may not work from VDF/MOD. In this case, just copy `bass.dll` to `<GOTHIC_DIR>/System`. 
+
 
 ### Standalone using SystemPack
 
@@ -66,9 +69,11 @@ zBassMusic can run on a clean Gothic version with only System Pack. To load it, 
 zBassMusic.dll
 ```
 
+
 ### Using union-universal-loader
 
 zBassMusic is not compatible with union-universal-loader at this moment. If you prefer this method, just include it in `pre.load` as a standalone plugin. 
+
 
 ### Using custom DLL loader (eg. Ikarus)
 
