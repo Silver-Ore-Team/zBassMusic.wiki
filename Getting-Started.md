@@ -76,6 +76,7 @@ You can load the plugin DLL into Gothic memory using any DLL loader. If you are 
 ```
 func void INIT_GLOBAL()
 {
+    LoadLibrary("UnionAPI.dll");
     LoadLibrary("zBassMusic.dll");
     // ...
 }
